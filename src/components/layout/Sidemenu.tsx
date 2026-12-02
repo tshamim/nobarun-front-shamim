@@ -73,7 +73,13 @@ const Sidemenu: React.FC<SidemenuProps> = ({ categoriesList, isfixed }) => {
           color="gray.700"
           className="sidebar-menu__link"
         >
-          <NavLink href={'/' + item.slug} color="gray.700">
+          <NavLink
+            href={item.url || '/' + item.slug}
+            color="gray.700"
+            {...(item.extLink
+              ? { target: '_blank', rel: 'noopener noreferrer' }
+              : {})}
+          >
             <FlexBox py="6px" color="inherit" key={item.name}>
               <Icon variant="small" mr="0.75rem">
                 {item.icon}
