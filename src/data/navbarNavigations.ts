@@ -16,6 +16,11 @@ const navbarNavigations = [
     url: '/blogs',
   },
   {
+    title: 'Ask for Support',
+    url: 'https://nobarun.corderp.com/support',
+    extLink: true,
+  },
+  {
     title: 'Contact Us',
     url: '/contact',
   },
