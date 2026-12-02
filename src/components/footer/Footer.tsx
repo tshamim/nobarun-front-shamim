@@ -66,8 +66,21 @@ const Footer: React.FC = () => {
             </p>
           </div>
 
-          {/* DMCA Badge + Ask For Support */}
+          {/* Ask For Support + DMCA Badge */}
           <div className="footer-dmca">
+            <a
+              href="https://nobarun.corderp.com/support"
+              title="Ask For Support"
+              target="_blank"
+              rel="noreferrer noopener"
+            >
+              <img
+                src="/assets/images/ask-for-support.png"
+                alt="Ask For Support - Click Here"
+                width={150}
+                height={40}
+              />
+            </a>
             <a
               href="//www.dmca.com/Protection/Status.aspx?ID=b678e4b2-c844-4be2-a23b-448888201af6"
               title="DMCA.com Protection Status"
@@ -77,20 +90,8 @@ const Footer: React.FC = () => {
               <img
                 src="https://images.dmca.com/Badges/dmca_protected_24_120.png?ID=b678e4b2-c844-4be2-a23b-448888201af6"
                 alt="DMCA.com Protection Status"
-                width={120}
-                height={70}
-              />
-            </a>
-            <a
-              href="https://nobarun.corderp.com/support"
-              title="Ask For Support"
-              className="footer-support-link"
-            >
-              <img
-                src="/assets/images/ask-for-support.png"
-                alt="Ask For Support - Click Here"
-                width={240}
-                height={64}
+                width={150}
+                height={88}
               />
             </a>
           </div>

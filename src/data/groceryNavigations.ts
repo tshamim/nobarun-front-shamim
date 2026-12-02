@@ -20,6 +20,13 @@ const groceryNavigations = [
     slug: 'blogs',
   },
   {
+    icon: 'support',
+    name: 'Ask for Support',
+    slug: '',
+    url: 'https://nobarun.corderp.com/support',
+    extLink: true,
+  },
+  {
     icon: 'users-solid',
     name: 'Contact Us',
     slug: 'contact',
