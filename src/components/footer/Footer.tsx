@@ -66,7 +66,7 @@ const Footer: React.FC = () => {
             </p>
           </div>
 
-          {/* DMCA Badge */}
+          {/* DMCA Badge + Ask For Support */}
           <div className="footer-dmca">
             <a
               href="//www.dmca.com/Protection/Status.aspx?ID=b678e4b2-c844-4be2-a23b-448888201af6"
@@ -79,6 +79,18 @@ const Footer: React.FC = () => {
                 alt="DMCA.com Protection Status"
                 width={120}
                 height={70}
+              />
+            </a>
+            <a
+              href="https://nobarun.corderp.com/support"
+              title="Ask For Support"
+              className="footer-support-link"
+            >
+              <img
+                src="/assets/images/ask-for-support.png"
+                alt="Ask For Support - Click Here"
+                width={240}
+                height={64}
               />
             </a>
           </div>
